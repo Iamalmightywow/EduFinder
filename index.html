@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>EduFinder Pune</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="manifest" href="manifest.json">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+</head>
+
+<body>
+
+<header>
+<h1>EduFinder</h1>
+</header>
+
+<div class="filters">
+
+<input id="search" placeholder="Search school">
+
+<select id="boardFilter">
+<option value="">All Boards</option>
+<option>CBSE</option>
+<option>ICSE</option>
+<option>IB</option>
+<option>State</option>
+</select>
+
+<input id="areaFilter" placeholder="Area">
+
+<button onclick="applyFilters()">Filter</button>
+
+</div>
+
+<div id="map"></div>
+
+<div id="enquiryModal" class="modal">
+
+<form id="enquiryForm">
+
+<h3>Admission Enquiry</h3>
+
+<input id="parentName" placeholder="Parent Name" required>
+
+<input id="phone" placeholder="Phone" required>
+
+<input id="schoolName" readonly>
+
+<textarea id="message" placeholder="Message"></textarea>
+
+<button type="submit">Submit</button>
+
+<button type="button" onclick="closeForm()">Cancel</button>
+
+</form>
+
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

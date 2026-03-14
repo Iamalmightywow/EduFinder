@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Delhi Public School Pune",
+  "board": "CBSE",
+  "area": "Kharadi",
+  "lat": 18.5539,
+  "lng": 73.9476,
+  "whatsapp": "919876543210"
+ },
+ {
+  "name": "The Bishop's School",
+  "board": "ICSE",
+  "area": "Camp",
+  "lat": 18.5148,
+  "lng": 73.8796,
+  "whatsapp": "919876543211"
+ },
+ {
+  "name": "Indus International School",
+  "board": "IB",
+  "area": "Mulshi",
+  "lat": 18.4511,
+  "lng": 73.7450,
+  "whatsapp": "919876543212"
+ },
+ {
+  "name": "SNBP International School",
+  "board": "State",
+  "area": "Morwadi",
+  "lat": 18.6298,
+  "lng": 73.8131,
+  "whatsapp": "919876543213"
+ },
+ {
+  "name": "Vibgyor High School",
+  "board": "CBSE",
+  "area": "Balewadi",
+  "lat": 18.5703,
+  "lng": 73.7746,
+  "whatsapp": "919876543214"
+ }
+]
